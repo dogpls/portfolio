@@ -326,23 +326,11 @@ h3 {
 }
 
 .about {
-  font-size: 1.1rem;
+  font-size: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
   font-weight: normal;
   text-align: center;
   align-items: center;
   margin: 55px 0 0 0;
-}
-
-@media screen and (max-width: 736px) {
-  .about {
-    font-size: 1em;
-  }
-}
-
-@media screen and (max-width: 736px) {
-  .font-techstack {
-    font-size: clamp(32px, 4vw, 46px);
-  }
 }
 
 strong,
