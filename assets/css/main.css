@@ -333,6 +333,12 @@ h3 {
   margin: 55px 0 0 0;
 }
 
+@media screen and (max-width: 736px) {
+  .techstack-header {
+    font-size: clamp(32px, 4vw, 46px);
+  }
+}
+
 strong,
 b {
   font-weight: 900;
