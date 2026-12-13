@@ -646,8 +646,15 @@ footer {
 }
 
 .project-card:hover {
-  box-shadow: 0 8px 20px rgba(204, 87, 8, 0.836);
+  box-shadow: 0 8px 20px rgba(205, 80, 7, 0.1);
   cursor: pointer;
+}
+
+@media screen and (max-width: 736px) {
+  .project-card:hover {
+    box-shadow: none;
+    cursor: pointer;
+  }
 }
 
 /* Main */
