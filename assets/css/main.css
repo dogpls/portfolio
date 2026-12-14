@@ -322,7 +322,7 @@ h3 {
   line-height: 1.25em;
   letter-spacing: -0.05em;
   text-align: center;
-  color: #f2f0f8;
+  color: #ffdfc6;
 }
 
 strong,
@@ -372,7 +372,7 @@ ol {
   box-shadow:
     0 8px 10px 0 rgba(205, 115, 20, 0.1),
     inset 0 1px 0 rgba(255, 125, 0, 0.2);
-  color: #f2f0f8; /* Second Font Color */
+  color: #ffdfc6; /* Second Font Color */
 }
 
 @media screen and (max-width: 736px) {
