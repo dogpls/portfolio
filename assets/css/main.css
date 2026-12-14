@@ -1419,6 +1419,7 @@ img {
   .expertise {
     width: min(100% - 40px, 480px);
     padding-bottom: 48px;
+    margin-top: 2;
   }
 
   .expertise h1 {
