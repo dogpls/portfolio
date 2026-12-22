@@ -1615,6 +1615,7 @@ Button Designs
 
 .btn-wave-fill {
   display: inline-block;
+  margin: 10px;
   padding: 14px 34px;
   border: 2px solid #94430d;
   border-radius: 999px;
