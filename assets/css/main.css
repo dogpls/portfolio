@@ -650,6 +650,10 @@ footer {
   fill: orangered;
 }
 
+.gallery h3 {
+  margin: 5px;
+}
+
 /* Projects */
 .project-card {
   display: block;
