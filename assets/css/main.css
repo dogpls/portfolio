@@ -906,15 +906,6 @@ body.is-touch .main {
     center center;
 }
 
-@media screen and (max-width: 736px) {
-  #techstack {
-    background-size:
-    256px 256px,
-    contain;
-  }
-}
-
-
 /* HOMELAB SECTION */
 
 .homelab-grid {
