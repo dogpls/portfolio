@@ -892,7 +892,6 @@ body.is-touch .main {
   color: #ff7300;
 }
 
-#about,
 #techstack,
 #projects,
 #homelab {
@@ -1213,6 +1212,7 @@ img {
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
+  color: #dabda7;
 }
 
 /* Responsive grid */
