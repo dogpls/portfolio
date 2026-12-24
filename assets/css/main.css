@@ -909,8 +909,8 @@ body.is-touch .main {
 @media screen and (max-width: 736px) {
   #techstack {
     background-size:
-      156px 156px,
-      cover;
+      256px 256px,
+      contain;
   }
 }
 
